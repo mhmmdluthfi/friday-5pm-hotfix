@@ -1,6 +1,6 @@
 import os
 
-LINE = "fix: restore prod checkout broken by Friday's 4:58 deploy"
+LINE = "fix: revert 4:58 Friday deploy that broke checkout"
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
